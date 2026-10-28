@@ -168,9 +168,9 @@ export default function Sidebar({ mobileOpen, setMobileOpen }: SidebarProps) {
               className="w-8 h-8 rounded-lg flex items-center justify-center"
               style={{ backgroundColor: pageColor }}
             >
-              <span className="text-white font-bold">D&S</span>
+              <span className="text-white font-bold">P</span>
             </div>
-            <span className="font-semibold text-lg" style={{ color: 'var(--foreground)' }}>Don & Sons</span>
+            <span className="font-semibold text-lg" style={{ color: 'var(--foreground)' }}>P Bake</span>
           </div>
         )}
         {collapsed && (
